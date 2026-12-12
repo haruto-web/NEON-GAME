@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Drift</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="hud">
+        <div>
+          <span class="label">SCORE</span>
+          <strong id="score">0000</strong>
+        </div>
+        <div>
+          <span class="label">LEVEL</span>
+          <strong id="level">01 / 100</strong>
+        </div>
+        <div>
+          <span class="label">POWER</span>
+          <strong id="power">---</strong>
+        </div>
+        <div>
+          <span class="label">BEST</span>
+          <strong id="best">0000</strong>
+        </div>
+      </header>
+
+      <section class="stage" id="stage" aria-label="Game area">
+        <canvas id="game"></canvas>
+        <div class="terrain-label" id="terrain-label">NEON CITY · SECTOR 1</div>
+        <div class="boss-meter" id="boss-meter" aria-label="Boss health">
+          <span id="boss-name">BOSS</span>
+          <div><i id="boss-health"></i></div>
+        </div>
+        <div class="overlay" id="overlay">
+          <p class="eyebrow">ENDLESS ARCADE</p>
+          <h1 id="title">NEON<br />DRIFT</h1>
+          <p id="message">Bosses deploy flicker ships and chasing black holes. Dodge their blasts.</p>
+          <button id="start">START RUN</button>
+        </div>
+      </section>
+
+      <div class="controls" aria-label="Movement controls">
+        <button data-key="left" aria-label="Move left">&#8592;</button>
+        <button data-key="up" aria-label="Move up">&#8593;</button>
+        <button data-key="down" aria-label="Move down">&#8595;</button>
+        <button data-key="right" aria-label="Move right">&#8594;</button>
+      </div>
+      <p class="help">Arrows / WASD · Auto-fire · + triple-shot · Stars shield · Dodge split holes</p>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
